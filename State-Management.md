@@ -105,6 +105,12 @@ audio.onerror = error => {
   console.log(`Err: ${error.code}`, `Msg: ${error.message}`)
 }
 ```
+#### error codes and messages
+0. OK
+1. Incompatible Browser
+2. Unsupported Audio Codec
+3. Invalid Audio File Type
+4. Audio File Not Found
 
 # Grab All States
 `dAudio` triggers a callback on every state change, named `onstate`. You can grab all the states on a single callback. If you need `init` state, you have to pass your `onstate` callback function to the constructor argument:
