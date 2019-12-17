@@ -54,8 +54,28 @@ audio.repeat = true; // Sets repeat functionality on
 ```
 
 ## autoplay
-Sets and gets the repeat functionality status. If `true` the player starts playing immediately when ready. The default value is `false`.
+Sets and gets the autoplay functionality status. If `true` the player starts playing immediately when ready. The default value is `false`.
 ```javascript
 let autoplayStatus = audio.autoplay; // Gets autoplay status as boolean (true/false)
 audio.autoplay = true; // Sets autoplay functionality on 
+```
+
+## remaster
+Sets and gets the smart remaster functionality status. If `true` the smart remaster affects the output sound. The default value is `true`.
+```javascript
+let remasteringStatus = audio.remaster; // Gets remaster status as boolean (true/false)
+audio.remaster = false; // Sets smart remaster functionality off 
+```
+
+## volume
+Sets or gets the output sound volume in `decibels(dB)` as `integer`. Minimum acceptable value is `-100dB` and maximum acceptable value is `0dB`. The default value is `0`;
+```javascript
+let currentVolume = audio.volume; // Gets current output volume in decibels
+audio.volume = -10; // Sets the output volume to -10dB
+```
+
+## state
+Returns the last state of the `dAudio` object.
+```javascript
+let lastState = audio.state; // Gets the latest status
 ```
