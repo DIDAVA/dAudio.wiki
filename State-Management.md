@@ -39,7 +39,7 @@ audio.ononline = () => { /* your script */ };
 ```
 
 ## offline
-`offline` state comes after up after `load` state when `dAudio` detects the source is a `Blob`.
+`offline` state comes up after `load` state when `dAudio` detects the source is a `Blob`.
 ```javascript
 audio.onoffline = () => { /* your script */ };
 ```
