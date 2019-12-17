@@ -14,3 +14,4 @@ You can set the source with an HTML file input as a blob:
   };
 </script>
 ```
+**Note:** Audio streams are not supported by `dAudio`. If you need stream playback please check the [eAudio](https://www.github.com/DIDAVA/eAudio) project which supports online stream playback.
