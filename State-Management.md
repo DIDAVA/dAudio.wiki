@@ -1,8 +1,8 @@
 # Providing Callbacks
-`dAudio` object reports every step of it's functionality by changing the `state` property and calling the callback functions for each state change if provided by user. You have two ways to provide your callbacks.
+`dAudio` object reports every step of it's functionality by changing the `state` property and calling the callback functions for each state if provided by user. You have two ways to provide your callbacks.
 
 #### Method 1
-Provide your callbacks as an object to constructor argument:
+Provide your callbacks as an object to constructor's argument:
 ```javascript
 const audio = new dAudio({
   onload: () => { /* your script */ },
@@ -96,4 +96,37 @@ audio.onstop = () => { /* your script */ };
 `repeat` state comes up after `end` state when `dAudio` checks for repeat setting and repeat is on.
 ```javascript
 audio.onrepeat = () => { /* your script */ };
+```
+
+## error
+`error` state may comes up every where when something wrong happens. `error` state sends back `code` and `message` properties to your callback:
+```javascript
+audio.onerror = error => {
+  console.log(`Err: ${error.code}`, `Msg: ${error.message}`)
+}
+```
+
+# Grab All States
+`dAudio` triggers a callback on every state change, named `onstate`. You can grab all the states on a single callback. If you need `init` state, you have to pass your `onstate` callback function to the constructor argument:
+```javascript
+const audio = new dAudio({
+  onstate: state => {
+    if (state.name == 'init') { /* your script */ }
+    if (state.name == 'load') { /* your script */ }
+    if (state.name == 'error') {
+      console.log(`Err: ${state.code}`, `Msg: ${state.message}`)
+    }
+  }
+});
+
+// OR //
+
+const audio = new dAudio();
+audio.onstate = state => {
+    if (state.name == 'init') { /* your script */ }
+    if (state.name == 'load') { /* your script */ }
+    if (state.name == 'error') {
+      console.log(`Err: ${state.code}`, `Msg: ${state.message}`)
+    }
+};
 ```
