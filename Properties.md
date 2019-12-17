@@ -82,7 +82,7 @@ let lastState = audio.state; // Gets the latest status
 **Note:** For more details and state management please read the [State Management](https://www.github.com/DIDAVA/dAudio/wiki/State-Management) page.
 
 ## eq
-`eq` is an object containing 12 frequency bands and their gain values in `decibles`. The minimum value for each band is `-12dB` and the maximum value is `3dB`. The default value for each band is `0dB`. The frequency bands are `31Hz`,`63Hz`,`125Hz`,`250Hz`,`500Hz`,`1kHz`,`2kHz`,`4kHz`,`8kHz`,`12kHz`,`16kHz` and `20kHz`. You can set or get the gain values like below:
+`eq` is an object containing 12 frequency bands and their gain values in `decibles`. The minimum value for each band is `-12dB` and the maximum value is `3dB`. The default value for each band is `0dB`. The frequency bands are `31Hz`, `63Hz`, `125Hz`, `250Hz`, `500Hz`, `1kHz`, `2kHz`, `4kHz`, `8kHz`, `12kHz`, `16kHz` and `20kHz`. You can set or get the gain values like below:
 ```javascript
 audio.eq['31Hz']  = 0;
 audio.eq['63Hz']  = 0;
