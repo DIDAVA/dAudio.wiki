@@ -33,3 +33,15 @@ Returns current source total duration in `seconds` when the file loads.
 ```javascript
 let audioDuration = audio.duration; // Gets the total audio duration
 ```
+
+## currentTime
+Gets the current playback time or seeks to your target position in `seconds`. Seek functionality also works when the player is paused or stopped.
+```javascript
+let currentTime = audio.currentTime; // Gets the current playback time in seconds
+audio.currentTime = 10; // Seeks to target time (10 Seconds)
+```
+## isPlaying
+Returns `true` if audio is playing and `false` when playback is paused or stopped.
+```javascript
+let isAudioPlaying = audio.isPlaying; // Gets playing status as boolean (true/false)
+```
