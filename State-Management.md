@@ -33,67 +33,67 @@ audio.onload = () => { /* your script */ };
 ```
 
 ## online
-`online` state comes up when `dAudio` detects the source is a `URL` and needs to be downloaded.
+`online` state comes up after `load` state when `dAudio` detects the source is a `URL` and needs to be downloaded.
 ```javascript
 audio.ononline = () => { /* your script */ };
 ```
 
 ## offline
-`offline` state comes up when `dAudio` detects the source is a `Blob`.
+`offline` state comes after up after `load` state when `dAudio` detects the source is a `Blob`.
 ```javascript
 audio.onoffline = () => { /* your script */ };
 ```
 
 ## decode
-`decode` state comes up when `dAudio` starts to decode the audio file.
+`decode` state comes up after `online` or `offline` states when `dAudio` starts to decode the audio file.
 ```javascript
 audio.ondecode = () => { /* your script */ };
 ```
 
 ## remaster
-`remaster` state comes up when `dAudio` starts to scan and analyze the audio file.
+`remaster` state comes up after `decode` state when `dAudio` starts to scan and analyze the audio file.
 ```javascript
 audio.onremaster = () => { /* your script */ };
 ```
 
 ## ready
-`ready` state comes up when `dAudio` is ready to play.
+`ready` state comes up after `remaster` state when `dAudio` is ready to play.
 ```javascript
 audio.onready = () => { /* your script */ };
 ```
 
 ## autoplay
-`autoplay` state comes up when `dAudio` checks for autoplay and autoplay is on.
+`autoplay` state comes up after `ready` state when `dAudio` checks for autoplay setting and autoplay is on.
 ```javascript
 audio.onautoplay = () => { /* your script */ };
 ```
 
 ## play
-`play` state comes up when `dAudio` starts playing.
+`play` state comes up after `ready` or `autoplay` states when `dAudio` starts playing.
 ```javascript
 audio.onplay = () => { /* your script */ };
 ```
 
 ## pause
-`pause` state comes up when `dAudio` pauses the playback.
+`pause` state comes up after `play` state when `dAudio` pauses the playback.
 ```javascript
 audio.onpause = () => { /* your script */ };
 ```
 
 ## stop
-`stop` state comes up when `dAudio` stops the playback.
+`stop` state comes up after `play` or `pause` states when `dAudio` stops the playback.
 ```javascript
 audio.onstop = () => { /* your script */ };
 ```
 
 ## end
-`end` state comes up when `dAudio` has reached to the end of audio file.
+`end` state comes up after `stop` state when `dAudio` has reached to the end of audio file.
 ```javascript
 audio.onstop = () => { /* your script */ };
 ```
 
 ## repeat
-`repeat` state comes up when `dAudio` reached to the end and repeat status is on.
+`repeat` state comes up after `end` state when `dAudio` checks for repeat setting and repeat is on.
 ```javascript
 audio.onrepeat = () => { /* your script */ };
 ```
