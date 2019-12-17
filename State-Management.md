@@ -123,8 +123,8 @@ const audio = new dAudio({
 
 const audio = new dAudio();
 audio.onstate = state => {
-    if (state.name == 'init') { /* your script */ }
     if (state.name == 'load') { /* your script */ }
+    if (state.name == 'play') { /* your script */ }
     if (state.name == 'error') {
       console.log(`Err: ${state.code}`, `Msg: ${state.message}`)
     }
