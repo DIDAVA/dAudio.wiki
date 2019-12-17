@@ -61,3 +61,39 @@ audio.onremaster = () => { /* your script */ };
 ```javascript
 audio.onready = () => { /* your script */ };
 ```
+
+## autoplay
+`autoplay` state comes up when `dAudio` checks for autoplay and autoplay is on.
+```javascript
+audio.onautoplay = () => { /* your script */ };
+```
+
+## play
+`play` state comes up when `dAudio` starts playing.
+```javascript
+audio.onplay = () => { /* your script */ };
+```
+
+## pause
+`pause` state comes up when `dAudio` pauses the playback.
+```javascript
+audio.onpause = () => { /* your script */ };
+```
+
+## stop
+`stop` state comes up when `dAudio` stops the playback.
+```javascript
+audio.onstop = () => { /* your script */ };
+```
+
+## end
+`end` state comes up when `dAudio` has reached to the end of audio file.
+```javascript
+audio.onstop = () => { /* your script */ };
+```
+
+## repeat
+`repeat` state comes up when `dAudio` reached to the end and repeat status is on.
+```javascript
+audio.onrepeat = () => { /* your script */ };
+```
