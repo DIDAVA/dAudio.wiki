@@ -15,3 +15,21 @@ You can set the source with an HTML file input as a blob:
 </script>
 ```
 **Note:** Audio streams are not supported by `dAudio`. If you need stream playback please check the [eAudio](https://www.github.com/DIDAVA/eAudio) project which supports online stream playback.
+
+## type
+Returns current source file mime-type when the file loads.
+```javascript
+let mimeType = audio.type; // Gets the file mime-type
+```
+
+## size
+Returns current source file size in `bytes` when the file loads.
+```javascript
+let fileSize = audio.size; // Gets the file size
+```
+
+## duration
+Returns current source total duration in `seconds` when the file loads.
+```javascript
+let audioDuration = audio.duration; // Gets the total audio duration
+```
