@@ -79,3 +79,4 @@ Returns the last state of the `dAudio` object.
 ```javascript
 let lastState = audio.state; // Gets the latest status
 ```
+**Note:** For more details and state management please read the [State Management](https://www.github.com/DIDAVA/dAudio/wiki/State_Management) page.
