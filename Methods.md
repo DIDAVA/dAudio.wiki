@@ -1,4 +1,3 @@
-# Methods
 `dAudio` has a very small amount of standard and useful methods:
 
 ## play()
